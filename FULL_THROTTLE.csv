@@ -1,0 +1,7 @@
+driver,team,points,position,flag
+Hamilton,Mercedes,420,1,
+Verstappen,RedBull,419,2,
+Leclerc,Ferrari,305,3,
+Norris,McLaren,299,4,
+Alonso,AstonMartin,250,5,
+Senna,Legacy,999,0,CTF{FULL_THROTTLE}
